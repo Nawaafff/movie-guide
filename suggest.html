@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Suggest a Movie</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Movie Guide</h1>
+<p>Find a movie to watch</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="movies.html">Movies</a>
+<a href="suggest.html">Suggest a Movie</a>
+<a href="about.html">About</a>
+</nav>
+
+<section class="content">
+<h2>Suggest a Movie</h2>
+<p>Tell us about a movie you like. (* required)</p>
+
+<form action="suggest.php" method="post">
+<label for="name">Name: *</label><br>
+<input type="text" id="name" name="name"><br>
+
+<label for="title">Movie Title: *</label><br>
+<input type="text" id="title" name="title"><br>
+
+<label for="genre">Genre: *</label><br>
+<select id="genre" name="genre">
+<option value="">Choose</option>
+<option value="Action">Action</option>
+<option value="Drama">Drama</option>
+<option value="Sci-Fi">Sci-Fi</option>
+<option value="Animation">Animation</option>
+<option value="Comedy">Comedy</option>
+</select><br>
+
+<input type="submit" value="Send" class="btn">
+</form>
+</section>
+
+<footer>
+<p>Movie Guide - CS0135 Project</p>
+</footer>
+
+</body>
+</html>

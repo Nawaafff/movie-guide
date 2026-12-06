@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<movies>
+    <movie>
+        <title>Inception</title>
+        <genre>Sci-Fi</genre>
+        <year>2010</year>
+    </movie>
+    <movie>
+        <title>The Dark Knight</title>
+        <genre>Action</genre>
+        <year>2008</year>
+    </movie>
+    <movie>
+        <title>Interstellar</title>
+        <genre>Sci-Fi</genre>
+        <year>2014</year>
+    </movie>
+    <movie>
+        <title>Toy Story</title>
+        <genre>Animation</genre>
+        <year>1995</year>
+    </movie>
+    <movie>
+        <title>Wadjda</title>
+        <genre>Drama</genre>
+        <year>2012</year>
+    </movie>
+    <movie>
+        <title>Forrest Gump</title>
+        <genre>Drama</genre>
+        <year>1994</year>
+    </movie>
+    <movie>
+        <title>Top Gun: Maverick</title>
+        <genre>Action</genre>
+        <year>2022</year>
+    </movie>
+    <movie>
+        <title>The Lion King</title>
+        <genre>Animation</genre>
+        <year>1994</year>
+    </movie>
+</movies>
