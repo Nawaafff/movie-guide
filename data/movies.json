@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010
+  },
+  {
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008
+  },
+  {
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014
+  },
+  {
+    "title": "Toy Story",
+    "genre": "Animation",
+    "year": 1995
+  },
+  {
+    "title": "Wadjda",
+    "genre": "Drama",
+    "year": 2012
+  },
+  {
+    "title": "Forrest Gump",
+    "genre": "Drama",
+    "year": 1994
+  },
+  {
+    "title": "Top Gun: Maverick",
+    "genre": "Action",
+    "year": 2022
+  },
+  {
+    "title": "The Lion King",
+    "genre": "Animation",
+    "year": 1994
+  }
+]
