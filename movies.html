@@ -24,7 +24,7 @@
 
 <div class="search-box">
 <label for="genre">Genre:</label>
-<select id="genre" onchange="showMovies()">
+<select id="genre">
 <option value="All">All</option>
 <option value="Action">Action</option>
 <option value="Drama">Drama</option>
@@ -33,6 +33,7 @@
 </select>
 </div>
 
+<p id="message"></p>
 <div id="list"></div>
 </section>
 
@@ -40,38 +41,7 @@
 <p>Movie Guide - CS0135 Project</p>
 </footer>
 
-<script>
-var xml;
-var xhr = new XMLHttpRequest();
-xhr.open("GET", "movies.xml", true);
-xhr.onreadystatechange = function() {
-if (xhr.readyState === 4 && xhr.status === 200) {
-xml = xhr.responseXML;
-showMovies();
-}
-};
-xhr.send();
-
-function showMovies() {
-var genre = document.getElementById("genre").value;
-var movies = xml.getElementsByTagName("movie");
-var text = "";
-
-for (let i = 0; i < movies.length; i++) {
-var title = movies[i].getElementsByTagName("title")[0].textContent;
-var g = movies[i].getElementsByTagName("genre")[0].textContent;
-var year = movies[i].getElementsByTagName("year")[0].textContent;
-
-if (genre == "All" || genre == g) {
-text += "<div class='movie'><h3>" + title + "</h3>";
-text += "<p><b>Genre:</b> " + g + "</p>";
-text += "<p><b>Year:</b> " + year + "</p></div>";
-}
-}
-
-document.getElementById("list").innerHTML = text;
-}
-</script>
+<script src="script.js" defer></script>
 
 </body>
 </html>

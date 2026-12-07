@@ -9,10 +9,10 @@ Bandar Alharkan
 Faisal Almutairi
 
 Who did what:
-Nawaf - movies page and the genre filter (javascript)
+Nawaf - movies page and the genre filter (script.js)
 Aseel - home page, about page and the css
 Bandar - suggest form and the php page
-Faisal - movies.xml file, testing and the pdf
+Faisal - movies.json file, testing and the pdf
 
 How to run:
 1- extract the zip in a folder
