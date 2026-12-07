@@ -31,7 +31,6 @@ function filterMovies(genre) {
 }
 
 async function loadMovies() {
-  message.textContent = "Loading movies...";
   try {
     const response = await fetch("data/movies.json");
     if (!response.ok) {

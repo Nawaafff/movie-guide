@@ -1,3 +1,19 @@
+<?php
+$name = trim(filter_input(INPUT_POST, "name", FILTER_UNSAFE_RAW) ?? "");
+$title = trim(filter_input(INPUT_POST, "title", FILTER_UNSAFE_RAW) ?? "");
+$genre = trim(filter_input(INPUT_POST, "genre", FILTER_UNSAFE_RAW) ?? "");
+
+$errors = [];
+if ($name === "") {
+  $errors["name"] = "Enter your name.";
+}
+if ($title === "") {
+  $errors["title"] = "Enter the movie title.";
+}
+if ($genre === "") {
+  $errors["genre"] = "Choose a genre.";
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,37 +37,28 @@
 
 <section class="content">
 <h2>Result</h2>
-<?php
-$name = htmlspecialchars($_POST["name"]);
-$title = htmlspecialchars($_POST["title"]);
-$genre = htmlspecialchars($_POST["genre"]);
-$error = false;
 
-if ($name == "") {
-echo "<p class='error'>Error: you must enter your name</p>";
-$error = true;
-}
-if ($title == "") {
-echo "<p class='error'>Error: you must enter the movie title</p>";
-$error = true;
-}
-if ($genre == "") {
-echo "<p class='error'>Error: you must choose a genre</p>";
-$error = true;
-}
+<?php if (isset($errors["name"])): ?>
+<p class="error" role="alert"><?= htmlspecialchars($errors["name"], ENT_QUOTES, "UTF-8") ?></p>
+<?php endif; ?>
+<?php if (isset($errors["title"])): ?>
+<p class="error" role="alert"><?= htmlspecialchars($errors["title"], ENT_QUOTES, "UTF-8") ?></p>
+<?php endif; ?>
+<?php if (isset($errors["genre"])): ?>
+<p class="error" role="alert"><?= htmlspecialchars($errors["genre"], ENT_QUOTES, "UTF-8") ?></p>
+<?php endif; ?>
 
-if ($error == true) {
-echo "<a href='suggest.html'>Go back</a>";
-} else {
-echo "<p class='success'>Thanks $name, we got your suggestion!</p>";
-echo "<table>";
-echo "<tr><th>Field</th><th>Value</th></tr>";
-echo "<tr><td>Name</td><td>$name</td></tr>";
-echo "<tr><td>Movie</td><td>$title</td></tr>";
-echo "<tr><td>Genre</td><td>$genre</td></tr>";
-echo "</table>";
-}
-?>
+<?php if ($name !== "" && $title !== "" && $genre !== ""): ?>
+<p class="success">Thanks <?= htmlspecialchars($name, ENT_QUOTES, "UTF-8") ?>, we got your suggestion!</p>
+<table>
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Name</td><td><?= htmlspecialchars($name, ENT_QUOTES, "UTF-8") ?></td></tr>
+<tr><td>Movie</td><td><?= htmlspecialchars($title, ENT_QUOTES, "UTF-8") ?></td></tr>
+<tr><td>Genre</td><td><?= htmlspecialchars($genre, ENT_QUOTES, "UTF-8") ?></td></tr>
+</table>
+<?php else: ?>
+<a href="suggest.html">Go back</a>
+<?php endif; ?>
 </section>
 
 <footer>
